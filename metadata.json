@@ -1,0 +1,7 @@
+{
+  "name": "ART&MODA&CASA - Galeria Digital",
+  "description": "ART&MODA&CASA. Curadoria exclusiva de moda, arte e estilo autoral.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
